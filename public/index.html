@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GM Console · The Great Christmas Heist</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>" />
+    <link rel="stylesheet" href="css/console.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">🎄 Christmas Heist <small>GM Console</small></div>
+      <nav id="stepper"></nav>
+      <div class="top-actions">
+        <button class="btn small" data-action="view-tools">🧰 Tools</button>
+        <button class="btn small gold" data-action="open-display">🖥 Open Display</button>
+        <button class="btn small ghost" data-action="clear-overlay" title="Remove the current pop-up from the display">Clear screen</button>
+        <button class="btn small ghost" data-action="reset">Reset</button>
+      </div>
+    </header>
+    <div class="warning">🤫 Keep this console off the projector — it shows the secret Heist Deck. Put the <b>Display</b> window on the big screen.</div>
+    <main class="layout">
+      <section id="main"></section>
+      <aside id="side"></aside>
+    </main>
+    <div id="modal"></div>
+    <div id="spinner"></div>
+    <script type="module" src="js/controller.js"></script>
+  </body>
+</html>

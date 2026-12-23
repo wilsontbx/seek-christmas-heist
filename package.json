@@ -1,0 +1,10 @@
+{
+  "name": "christmas-heist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "GM console + projector display for The Great Christmas Heist gift exchange game",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
